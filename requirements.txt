@@ -1,0 +1,6 @@
+marimo
+pydeck
+osmnx
+geopandas
+pandas
+ipython
